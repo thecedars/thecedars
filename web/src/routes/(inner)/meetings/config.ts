@@ -5,7 +5,7 @@ export const meetings = [
 	{ address: '8348	Oakview Cir', date: 'Sept 14', name: 'Rob Metcalf' },
 	{ address: '8358	Oakview Cir', date: 'Oct 5', name: 'Todd Pratt' },
 	{
-		address: 'The Foundry Church, 8835 Lackman Road, Lenexa, KS 66219',
+		address: 'Lenexa Community Center, 13420 Oak Street, Lenexa, KS, 66215',
 		date: 'Thursday Nov 5',
 		name: 'Annual Meeting',
 		fulladdress: true
