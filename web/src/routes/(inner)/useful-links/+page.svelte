@@ -32,3 +32,10 @@
 		http://www.weather.com/weather/local/66215
 	</a>
 </p>
+
+<p>
+	Lenexa City Code –&nbsp;
+	<a href="https://online.encodeplus.com/regs/lenexa-ks/index.aspx" target="_blank" rel="external noreferrer">
+		https://online.encodeplus.com/regs/lenexa-ks/index.aspx
+	</a>
+</p>

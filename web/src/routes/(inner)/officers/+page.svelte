@@ -34,10 +34,10 @@
 
 <p>Be sure to check out the board meeting schedule. All meetings are open to the homeowners.</p>
 
-<p>
-	<strong>
-		For Title Company inquiries regarding dues status, please fill out the form below.
-	</strong>
-</p>
+<!--<p>-->
+<!--	<strong>-->
+<!--		For Title Company inquiries regarding dues status, please fill out the form below.-->
+<!--	</strong>-->
+<!--</p>-->
 
-<Form inquiry="Title Company" />
+<!--<Form inquiry="Title Company" />-->
