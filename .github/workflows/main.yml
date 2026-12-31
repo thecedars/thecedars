@@ -37,6 +37,7 @@ jobs:
           server: ${{ vars.FTP_SERV }}
           username: ${{ vars.FTP_USER }}
           password: ${{ secrets.FTP_PASS }}
+          protocol: ftps
           local-dir: ./
           server-dir: application/
           exclude: |
