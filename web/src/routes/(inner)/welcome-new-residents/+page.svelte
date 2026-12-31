@@ -27,7 +27,7 @@
 	Take time to review our&nbsp;
 	<a href="/resources/CedarsCovs.pdf">restrictive covenants</a>
 	&nbsp; and&nbsp;
-	<a href="/resources/By-Laws-Amended-and-Adopted-March-2017.pdf">by-laws</a>
+	<a href="/resources/Updated Declaration of Restrictions 12.16.26.pdf">by-laws</a>
 	&nbsp; contained on this site. You will need to obtain prior approval to conduct a garage sale or make
 	changes to your home’s exterior, such as siding, deck, basketball goal or other structures. You may
 	submit a request to the Architectural Review Board Member. Every effort is made to simplify requirements,
