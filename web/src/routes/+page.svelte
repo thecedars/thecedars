@@ -5,8 +5,8 @@
 	import { fly } from 'svelte/transition';
 
 	let ready = false;
-	const spring = 'May 15-16';
-	const fall = 'Sept 13-14';
+	const spring = 'May 14-15';
+	const fall = 'Sept 17-18';
 
 	let yardsaledates = spring;
 
